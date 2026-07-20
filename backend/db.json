@@ -1,0 +1,51 @@
+{
+    "products":[
+        {
+            "id":1,
+            "name": "Oyster Mushrooms",
+            "price": "120",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/close-up-photo-oyster-mushroom-grey-background_114579-51838.jpg?size=626&ext=jpg&ga=GA1.2.455584429.1675157191&semt=ais"
+        },
+
+        {
+            "id":2,
+            "name": "Abalone Mushrooms",
+            "price": "250",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/mushroom-cultivation-clay-pot_181624-61013.jpg?size=626&ext=jpg&ga=GA1.2.455584429.1675157191&semt=ais"
+        },
+
+        {
+            "id":3,
+            "name": "Button Mushrooms",
+            "price": "250",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/fresh-mushrooms-wodden-background_1212-893.jpg?size=626&ext=jpg&ga=GA1.2.455584429.1675157191&semt=ais"
+        },
+
+        {
+            "id":4,
+            "name": "Dried Mushrooms",
+            "price": "250",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/close-up-dried-shiitake-mushrooms-wooden-background_127675-2747.jpg?size=626&ext=jpg&ga=GA1.2.455584429.1675157191&semt=ais"
+        },
+
+        {
+            "id":5,
+            "name": "Beech Mushrooms",
+            "price": "150",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/various-types-raw-healthy-mushrooms-arranged-old-wooden-table_23-2147953523.jpg?size=626&ext=jpg&ga=GA1.1.455584429.1675157191&semt=ais"
+        },
+
+        {
+            "id":6,
+            "name": "Portobello Mushrooms",
+            "price": "500",
+            "Weight": "200g",
+            "image":"https://img.freepik.com/free-photo/flat-lay-food-wooden-background_23-2148516806.jpg?size=626&ext=jpg&ga=GA1.1.455584429.1675157191&semt=ais"
+        }
+    ]
+}
